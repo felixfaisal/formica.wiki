@@ -1,4 +1,3 @@
-# Architecture 
 
 <p align="center">
     <img style="margin: 0 0 0 60px" src="https://user-images.githubusercontent.com/42486737/126069966-34197ca1-d374-40b6-8569-f753432adb4a.png" alt="formica banner"/>
