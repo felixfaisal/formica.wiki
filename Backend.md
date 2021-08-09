@@ -11,8 +11,10 @@ Django is responsible for interacting with Discord to authenticate user by using
 
 
 # Environment Variables
-1. **CLIENT_ID** 
+1. **CLIENT_ID** and **CLIENT_SECRET** <br>
+You can find them on the discord developer portal under oauth2 
+![Env](https://i.imgur.com/UleApyd.png)
 
-2. **CLIENT_SECRET** 
-
-3. **REDIRECT_URL_DISCORD**
+3. **REDIRECT_URL_DISCORD** <br> 
+You have to create a redirect url in the discord developer portal 
+![Redirect](https://i.imgur.com/wCsk4CF.png)
